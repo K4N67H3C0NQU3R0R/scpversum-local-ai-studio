@@ -1,0 +1,7 @@
+{
+  "project": "Forest research station",
+  "shots": [
+    {"id":"01", "prompt":"A weathered research station in a misty forest, slow camera push-in", "model":"undecided", "width":720, "height":1280, "fps":24, "seconds":6},
+    {"id":"02", "prompt":"Close-up of a flickering laboratory monitor, static camera", "model":"undecided", "width":720, "height":1280, "fps":24, "seconds":4}
+  ]
+}
